@@ -1,0 +1,18 @@
+
+# System
+.DS_Store
+Thumbs.db
+
+# Environments
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+env/
+venv/
+
+# Node modules
+node_modules/
+
+# Zip files
+*.zip
